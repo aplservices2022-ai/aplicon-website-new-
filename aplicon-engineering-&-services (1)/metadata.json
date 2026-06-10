@@ -1,0 +1,6 @@
+{
+  "name": "Aplicon Engineering & Services",
+  "description": "B2B Corporate and Industrial Engineering Services Website for solar power, thermal power, industrial automation, and water treatment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
